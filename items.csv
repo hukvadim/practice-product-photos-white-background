@@ -1,0 +1,16 @@
+id,file,wax_color,lid_color,source_type
+C01,C01.jpg,cream,wood,synthetic training render
+C02,C02.jpg,rose,wood,synthetic training render
+C03,C03.jpg,sage,wood,synthetic training render
+C04,C04.jpg,amber,wood,synthetic training render
+C05,C05.jpg,lavender,wood,synthetic training render
+C06,C06.jpg,cream,black,synthetic training render
+C07,C07.jpg,rose,black,synthetic training render
+C08,C08.jpg,sage,black,synthetic training render
+C09,C09.jpg,amber,black,synthetic training render
+C10,C10.jpg,lavender,black,synthetic training render
+C11,C11.jpg,cream,gold,synthetic training render
+C12,C12.jpg,rose,gold,synthetic training render
+C13,C13.jpg,sage,gold,synthetic training render
+C14,C14.jpg,amber,gold,synthetic training render
+C15,C15.jpg,lavender,gold,synthetic training render
